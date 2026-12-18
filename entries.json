@@ -3932,6 +3932,22 @@
       ],
       "added": "2026-12-18",
       "cleared": null
+    },
+    {
+      "id": "us-fl-287g-lee-county-sheriff",
+      "kind": "agency",
+      "name": "Lee County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Lee Co Sheriff",
+      "owner_names": ["LEE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-24", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Lee County Sheriff's Office signed a Task Force Model agreement on 2025-02-24. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to LEE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
     }
   ]
 }
