@@ -2787,6 +2787,31 @@
       ],
       "added": "2026-12-17",
       "cleared": null
+    },
+    {
+      "id": "ice-air-charter-aaf665",
+      "kind": "aircraft",
+      "name": "ICE Air charter: World Atlantic Airlines McDonnell Douglas MD-83 N805WA, hex AAF665",
+      "note": "Listed for its carrier, its route pattern and older ICE records, not for a call sign. NAS is not ICE Air's NASH: on five days another charter flew NASH55 while this aircraft flew NAS055. What NAS stands for is not known. Before 21 November 2026 it flew World Atlantic's own charters from Miami.",
+      "short": "ICE",
+      "hex": "aaf665",
+      "registration": "N805WA",
+      "serial": "53470",
+      "owner": "CARIBBEAN SUN AIRLINES INC",
+      "operator": "World Atlantic Airlines",
+      "icao_type": "MD83",
+      "basis": "carrier_hub",
+      "status": "ice_air_charter",
+      "evidence": [
+        {"date": "2026-11-24", "what": "Flew as NAS055 from Youngstown OH (YNG) to Newark NJ (EWR) and on to Alexandria LA (AEX), an ICE Air staging hub, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=aaf665&showTrace=2026-11-24"},
+        {"date": "2026-12-15", "what": "The same route again as NAS055. On 25 days from 2026-11-21 to 2026-12-17 it flew as NAS and two or three digits, based at Youngstown, and was at Alexandria on 11 of them; also Indianapolis, El Paso and Washington Dulles, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=aaf665&showTrace=2026-12-15"},
+        {"date": "2026-10", "what": "Youngstown-Warren Regional Airport has no scheduled airline service; ICE Flight Monitor counted 398 ICE flights there in 2025, and hundreds more at Youngstown and Akron-Canton in 2026.", "source_url": "https://www.latintimes.com/two-ohio-airports-quietly-became-major-ice-flight-hubs-handling-nearly-600-flights-this-year-600150"},
+        {"date": "2022-06-14", "what": "University of Washington Center for Human Rights, from ICE's own flight records: N805WA, operated by World Atlantic, flew ICE Air mission 171559.", "source_url": "https://jsis.washington.edu/humanrights/2022/06/14/abuses-in-the-air/"},
+        {"date": "2026", "what": "Detention Pipeline lists World Atlantic as a carrier of ICE's flights since 2013, as a subcontractor of CSI Aviation, ICE Air's broker.", "source_url": "https://detention-pipeline.transparencycascade.org/players/contractors/world-atlantic-airways/"},
+        {"date": "2026-12-17", "what": "FAA registry: N805WA is registered to CARIBBEAN SUN AIRLINES INC, which trades as World Atlantic Airlines, a MCDONNELL DOUGLAS AIRCRAFT CO MD 83, serial 53470.", "source_url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=805WA"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
     }
   ]
 }
