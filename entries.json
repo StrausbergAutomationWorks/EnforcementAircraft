@@ -2812,6 +2812,1126 @@
       ],
       "added": "2026-12-18",
       "cleared": null
+    },
+    {
+      "id": "us-al-287g-dekalb-county-sheriff",
+      "kind": "agency",
+      "name": "DeKalb County Sheriff's Office, Alabama",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "DeKalb Co Sheriff",
+      "owner_names": ["DEKALB COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["AL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-12-08", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: DeKalb County Sheriff's Office signed a Task Force Model agreement on 2025-12-08. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to DEKALB COUNTY SHERIFFS OFFICE, AL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-al-287g-etowah-county-sheriff",
+      "kind": "agency",
+      "name": "Etowah County Sheriff's Office, Alabama",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Etowah Co Sheriff",
+      "owner_names": ["ETOWAH COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["AL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-12-08", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Etowah County Sheriff's Office signed a Task Force Model agreement on 2025-12-08. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to ETOWAH COUNTY SHERIFFS OFFICE, AL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-al-287g-henry-county-sheriff",
+      "kind": "agency",
+      "name": "Henry County Sheriff's Office, Alabama",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Henry Co Sheriff",
+      "owner_names": ["HENRY COUNTY SHERIFF'S OFFICE", "HENRY COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["AL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-12-11", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Henry County Sheriff's Office signed a Task Force Model agreement on 2025-12-11. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to HENRY COUNTY SHERIFF'S OFFICE, HENRY COUNTY SHERIFFS OFFICE, AL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-al-287g-limestone-county-sheriff",
+      "kind": "agency",
+      "name": "Limestone County Sheriff's Office, Alabama",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Limestone Co Sheriff",
+      "owner_names": ["LIMESTONE COUNTY SHERIFF DEPARTMENT", "LIMESTONE COUNTY SHERIFF DEPT"],
+      "owner_states": ["AL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-06-11", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Limestone County Sheriff's Office signed a Task Force Model agreement on 2025-06-11. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to LIMESTONE COUNTY SHERIFF DEPARTMENT, LIMESTONE COUNTY SHERIFF DEPT, AL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-al-287g-marshall-county-sheriff",
+      "kind": "agency",
+      "name": "Marshall County Sheriff's Office, Alabama",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Marshall Co Sheriff",
+      "owner_names": ["MARSHALL COUNTY SHERIFF DEPT"],
+      "owner_states": ["AL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-09-15", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Marshall County Sheriff's Office signed a Task Force Model agreement on 2026-09-15. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MARSHALL COUNTY SHERIFF DEPT, AL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ar-287g-ar-state-police",
+      "kind": "agency",
+      "name": "Arkansas State Police",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "AR State Police",
+      "owner_names": ["ARKANSAS STATE POLICE"],
+      "owner_states": ["AR"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-07-07", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Arkansas State Police Department signed a Task Force Model agreement on 2025-07-07. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to ARKANSAS STATE POLICE, AR.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ar-287g-baxter-county-sheriff",
+      "kind": "agency",
+      "name": "Baxter County Sheriff's Office, Arkansas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Baxter Co Sheriff",
+      "owner_names": ["BAXTER COUNTY SHERIFFS DEPARTMENT", "BAXTER COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["AR"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-07-15", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Baxter County Sheriff's Office signed a Task Force Model agreement on 2025-07-15. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to BAXTER COUNTY SHERIFFS DEPARTMENT, BAXTER COUNTY SHERIFFS OFFICE, AR.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ar-287g-benton-county-sheriff",
+      "kind": "agency",
+      "name": "Benton County Sheriff's Office, Arkansas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Benton Co Sheriff",
+      "owner_names": ["BENTON COUNTY SHERIFFS DEPARTMENT", "BENTON COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["AR"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-06-12", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Benton County Sheriff's Office signed a Task Force Model agreement on 2026-06-12. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to BENTON COUNTY SHERIFFS DEPARTMENT, BENTON COUNTY SHERIFFS OFFICE, AR.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ar-287g-mississippi-county-sheriff",
+      "kind": "agency",
+      "name": "Mississippi County Sheriff's Office, Arkansas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Mississippi Co Sheriff",
+      "owner_names": ["MISSISSIPPI COUNTY SHERIFF DEPARTMENT", "MISSISSIPPI COUNTY SHERIFFS DEPARTMENT"],
+      "owner_states": ["AR"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-06-23", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Mississippi County Sheriff's Office signed a Task Force Model agreement on 2026-06-23. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MISSISSIPPI COUNTY SHERIFF DEPARTMENT, MISSISSIPPI COUNTY SHERIFFS DEPARTMENT, AR.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-alachua-county-sheriff",
+      "kind": "agency",
+      "name": "Alachua County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Alachua Co Sheriff",
+      "owner_names": ["ALACHUA COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Alachua County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to ALACHUA COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-bay-county-sheriff",
+      "kind": "agency",
+      "name": "Bay County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Bay Co Sheriff",
+      "owner_names": ["BAY COUNTY SHERIFF'S DEPT", "BAY COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Bay County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to BAY COUNTY SHERIFF'S DEPT, BAY COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-brevard-county-sheriff",
+      "kind": "agency",
+      "name": "Brevard County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Brevard Co Sheriff",
+      "owner_names": ["BREVARD COUNTY SHERIFF OFFICE", "BREVARD COUNTY SHERIFFS DEPARTMENT", "BREVARD COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-24", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Brevard County Sheriff's Office signed a Task Force Model agreement on 2025-02-24. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to BREVARD COUNTY SHERIFF OFFICE, BREVARD COUNTY SHERIFFS DEPARTMENT, BREVARD COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-broward-county-sheriff",
+      "kind": "agency",
+      "name": "Broward County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Broward Co Sheriff",
+      "owner_names": ["BROWARD COUNTY SHERIFF'S OFFICE", "BROWARD COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Broward County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to BROWARD COUNTY SHERIFF'S OFFICE, BROWARD COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-calhoun-county-sheriff",
+      "kind": "agency",
+      "name": "Calhoun County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Calhoun Co Sheriff",
+      "owner_names": ["CALHOUN COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Calhoun County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CALHOUN COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-charlotte-county-sheriff",
+      "kind": "agency",
+      "name": "Charlotte County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Charlotte Co Sheriff",
+      "owner_names": ["CHARLOTTE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Charlotte County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CHARLOTTE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-citrus-county-sheriff",
+      "kind": "agency",
+      "name": "Citrus County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Citrus Co Sheriff",
+      "owner_names": ["CITRUS COUNTY SHERIFF'S OFFICE", "CITRUS COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Citrus County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CITRUS COUNTY SHERIFF'S OFFICE, CITRUS COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-miami-pd",
+      "kind": "agency",
+      "name": "Miami Police Department, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Miami PD",
+      "owner_names": ["CITY OF MIAMI POLICE DEPARTMENT"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-08-28", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: City of Miami Police Department signed a Task Force Model agreement on 2025-08-28. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CITY OF MIAMI POLICE DEPARTMENT, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-collier-county-sheriff",
+      "kind": "agency",
+      "name": "Collier County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Collier Co Sheriff",
+      "owner_names": ["COLLIER COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-24", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Collier County Sheriff's Office signed a Task Force Model agreement on 2025-02-24. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to COLLIER COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-flagler-county-sheriff",
+      "kind": "agency",
+      "name": "Flagler County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Flagler Co Sheriff",
+      "owner_names": ["FLAGLER COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Flagler County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to FLAGLER COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-hernando-county-sheriff",
+      "kind": "agency",
+      "name": "Hernando County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Hernando Co Sheriff",
+      "owner_names": ["HERNANDO COUNTY SHERIFF", "HERNANDO COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Hernando County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to HERNANDO COUNTY SHERIFF, HERNANDO COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-hillsborough-county-sheriff",
+      "kind": "agency",
+      "name": "Hillsborough County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Hillsborough Co Sheriff",
+      "owner_names": ["HILLSBOROUGH COUNTY SHERIFF", "HILLSBOROUGH COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Hillsborough County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to HILLSBOROUGH COUNTY SHERIFF, HILLSBOROUGH COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-indian-river-county-sheriff",
+      "kind": "agency",
+      "name": "Indian River County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Indian River Co Sheriff",
+      "owner_names": ["INDIAN RIVER COUNTY SHERIFF'S OFFICE", "INDIAN RIVER COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Indian River County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to INDIAN RIVER COUNTY SHERIFF'S OFFICE, INDIAN RIVER COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-jackson-county-sheriff",
+      "kind": "agency",
+      "name": "Jackson County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Jackson Co Sheriff",
+      "owner_names": ["JACKSON COUNTY SHERIFFS DEPARTMENT", "JACKSON COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Jackson County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to JACKSON COUNTY SHERIFFS DEPARTMENT, JACKSON COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-jacksonville-sheriff",
+      "kind": "agency",
+      "name": "Jacksonville Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Jacksonville Sheriff",
+      "owner_names": ["CITY OF JACKSONVILLE SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Jacksonville Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CITY OF JACKSONVILLE SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-lake-county-sheriff",
+      "kind": "agency",
+      "name": "Lake County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Lake Co Sheriff",
+      "owner_names": ["LAKE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Lake County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to LAKE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-leon-county-sheriff",
+      "kind": "agency",
+      "name": "Leon County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Leon Co Sheriff",
+      "owner_names": ["LEON COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Leon County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to LEON COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-manatee-county-sheriff",
+      "kind": "agency",
+      "name": "Manatee County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Manatee Co Sheriff",
+      "owner_names": ["MANATEE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Manatee County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MANATEE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-marion-county-sheriff",
+      "kind": "agency",
+      "name": "Marion County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Marion Co Sheriff",
+      "owner_names": ["MARION CO SHERIFF OFFICE", "MARION COUNTY SHERIFFS DEPARTMENT", "MARION COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Marion County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MARION CO SHERIFF OFFICE, MARION COUNTY SHERIFFS DEPARTMENT, MARION COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-martin-county-sheriff",
+      "kind": "agency",
+      "name": "Martin County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Martin Co Sheriff",
+      "owner_names": ["MARTIN COUNTY SHERIFFS DEPARTMENT", "MARTIN COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Martin County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MARTIN COUNTY SHERIFFS DEPARTMENT, MARTIN COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-miami-dade-sheriff",
+      "kind": "agency",
+      "name": "Miami-Dade Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Miami-Dade Sheriff",
+      "owner_names": ["MIAMI-DADE SHERIFF'S OFFICE", "MIAMI-DADE SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Miami-Dade Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MIAMI-DADE SHERIFF'S OFFICE, MIAMI-DADE SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-monroe-county-sheriff",
+      "kind": "agency",
+      "name": "Monroe County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Monroe Co Sheriff",
+      "owner_names": ["MONROE COUNTY SHERIFF'S OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Monroe County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MONROE COUNTY SHERIFF'S OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-orange-county-sheriff",
+      "kind": "agency",
+      "name": "Orange County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Orange Co Sheriff",
+      "owner_names": ["ORANGE COUNTY SHERIFF'S OFFICE", "ORANGE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Orange County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to ORANGE COUNTY SHERIFF'S OFFICE, ORANGE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-osceola-county-sheriff",
+      "kind": "agency",
+      "name": "Osceola County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Osceola Co Sheriff",
+      "owner_names": ["OSCEOLA COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Osceola County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to OSCEOLA COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-palm-beach-county-sheriff",
+      "kind": "agency",
+      "name": "Palm Beach County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Palm Beach Co Sheriff",
+      "owner_names": ["PALM BEACH COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Palm Beach County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PALM BEACH COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-pasco-county-sheriff",
+      "kind": "agency",
+      "name": "Pasco County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Pasco Co Sheriff",
+      "owner_names": ["PASCO COUNTY SHERIFFS OFFICE", "PASCO SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Pasco County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PASCO COUNTY SHERIFFS OFFICE, PASCO SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-pinellas-county-sheriff",
+      "kind": "agency",
+      "name": "Pinellas County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Pinellas Co Sheriff",
+      "owner_names": ["PINELLAS COUNTY SHERIFF'S OFFICE", "PINELLAS COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Pinellas County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PINELLAS COUNTY SHERIFF'S OFFICE, PINELLAS COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-polk-county-sheriff",
+      "kind": "agency",
+      "name": "Polk County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Polk Co Sheriff",
+      "owner_names": ["POLK COUNTY SHERIFF'S OFFICE", "POLK COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Polk County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to POLK COUNTY SHERIFF'S OFFICE, POLK COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-putnam-county-sheriff",
+      "kind": "agency",
+      "name": "Putnam County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Putnam Co Sheriff",
+      "owner_names": ["PUTNAM COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Putnam County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PUTNAM COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-sarasota-county-sheriff",
+      "kind": "agency",
+      "name": "Sarasota County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Sarasota Co Sheriff",
+      "owner_names": ["SARASOTA COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Sarasota County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to SARASOTA COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-seminole-county-sheriff",
+      "kind": "agency",
+      "name": "Seminole County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Seminole Co Sheriff",
+      "owner_names": ["SEMINOLE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Seminole County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to SEMINOLE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-st-johns-county-sheriff",
+      "kind": "agency",
+      "name": "St. Johns County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "St. Johns Co Sheriff",
+      "owner_names": ["ST JOHNS COUNTY SHERIFF OFFICE", "ST JOHNS COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: St. Johns County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to ST JOHNS COUNTY SHERIFF OFFICE, ST JOHNS COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-st-lucie-county-sheriff",
+      "kind": "agency",
+      "name": "St. Lucie County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "St. Lucie Co Sheriff",
+      "owner_names": ["ST LUCIE COUNTY SHERIFFS DEPT", "ST LUCIE COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: St. Lucie County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to ST LUCIE COUNTY SHERIFFS DEPT, ST LUCIE COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-sumter-county-sheriff",
+      "kind": "agency",
+      "name": "Sumter County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Sumter Co Sheriff",
+      "owner_names": ["SUMTER COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Sumter County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to SUMTER COUNTY SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-tampa-pd",
+      "kind": "agency",
+      "name": "Tampa Police Department, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Tampa PD",
+      "owner_names": ["CITY OF TAMPA POLICE DEPARTMENT", "CITY OF TAMPA POLICE DEPT"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-28", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Tampa Police Department signed a Task Force Model agreement on 2025-02-28. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CITY OF TAMPA POLICE DEPARTMENT, CITY OF TAMPA POLICE DEPT, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-fl-287g-volusia-county-sheriff",
+      "kind": "agency",
+      "name": "Volusia County Sheriff's Office, Florida",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Volusia Co Sheriff",
+      "owner_names": ["VOLUSIA SHERIFFS OFFICE"],
+      "owner_states": ["FL"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Volusia County Sheriff's Office signed a Task Force Model agreement on 2025-02-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to VOLUSIA SHERIFFS OFFICE, FL.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ga-287g-ga-dps",
+      "kind": "agency",
+      "name": "Georgia Department of Public Safety (Georgia State Patrol)",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "GA DPS",
+      "owner_names": ["GEORGIA DEPARTMENT OF PUBLIC SAFETY", "GEORGIA DEPT OF PUBLIC SAFETY", "GEORGIA STATE PATROL AVIATION DIV", "GEORGIA STATE PATROL AVIATION DIVISION"],
+      "owner_states": ["GA"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-03-10", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Georgia Department of Public Safety signed a Task Force Model agreement on 2025-03-10. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to GEORGIA DEPARTMENT OF PUBLIC SAFETY, GEORGIA DEPT OF PUBLIC SAFETY, GEORGIA STATE PATROL AVIATION DIV, GEORGIA STATE PATROL AVIATION DIVISION, GA.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-in-287g-in-state-police",
+      "kind": "agency",
+      "name": "Indiana State Police",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "IN State Police",
+      "owner_names": ["INDIANA STATE POLICE"],
+      "owner_states": ["IN"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-08-04", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Indiana State Police Department signed a Task Force Model agreement on 2025-08-04. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to INDIANA STATE POLICE, IN.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ia-287g-ia-dps",
+      "kind": "agency",
+      "name": "Iowa Department of Public Safety (Iowa State Patrol)",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "IA DPS",
+      "owner_names": ["IOWA STATE PATROL", "STATE OF IOWA - IOWA STATE PATROL"],
+      "owner_states": ["IA"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-03-26", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Iowa Department of Public Safety signed a Task Force Model agreement on 2025-03-26. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to IOWA STATE PATROL, STATE OF IOWA - IOWA STATE PATROL, IA.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-la-287g-livingston-parish-sheriff",
+      "kind": "agency",
+      "name": "Livingston Parish Sheriff's Office, Louisiana",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Livingston Parish Sheriff",
+      "owner_names": ["LIVINGSTON PARISH SHERIFF DEPT", "LIVINGSTON PARISH SHERIFF'S OFFICE", "LIVINGSTON PARISH SHERIFFS OFFICE"],
+      "owner_states": ["LA"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-04-09", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Livingston Parish Sheriff's Office signed a Task Force Model agreement on 2026-04-09. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to LIVINGSTON PARISH SHERIFF DEPT, LIVINGSTON PARISH SHERIFF'S OFFICE, LIVINGSTON PARISH SHERIFFS OFFICE, LA.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-la-287g-la-state-police",
+      "kind": "agency",
+      "name": "Louisiana State Police",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "LA State Police",
+      "owner_names": ["DEPARTMENT OF PUBLIC SAFETY", "LOUISIANA DEPARTMENT OF PUBLIC SAFETY", "LOUISIANA STATE POLICE"],
+      "owner_states": ["LA"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-05-20", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Louisiana State Police Department signed a Task Force Model agreement on 2025-05-20. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to DEPARTMENT OF PUBLIC SAFETY, LOUISIANA DEPARTMENT OF PUBLIC SAFETY, LOUISIANA STATE POLICE, LA. The State Police is a part of the state's Department of Public Safety and Corrections; the agreement is the State Police's.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-la-287g-plaquemines-parish-sheriff",
+      "kind": "agency",
+      "name": "Plaquemines Parish Sheriff's Office, Louisiana",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Plaquemines Parish Sheriff",
+      "owner_names": ["PLAQUEMINES PARISH SHERIFF'S OFFICE"],
+      "owner_states": ["LA"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-06-11", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Plaquemines Parish Sheriff's Office signed a Task Force Model agreement on 2025-06-11. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PLAQUEMINES PARISH SHERIFF'S OFFICE, LA.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ms-287g-ms-dps",
+      "kind": "agency",
+      "name": "Mississippi Department of Public Safety",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "MS DPS",
+      "owner_names": ["MISSISSIPPI DEPARTMENT OF PUBLIC SAFETY"],
+      "owner_states": ["MS"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-12-08", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Mississippi Department of Public Safety signed a Task Force Model agreement on 2025-12-08. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MISSISSIPPI DEPARTMENT OF PUBLIC SAFETY, MS.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-mo-287g-mo-highway-patrol",
+      "kind": "agency",
+      "name": "Missouri State Highway Patrol",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "MO Highway Patrol",
+      "owner_names": ["MISSOURI STATE HIGHWAY PATROL", "MISSOURI STATE HIGHWAY PATROL AIRCRAFT DIVISION"],
+      "owner_states": ["MO"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-03-21", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Missouri Highway Patrol signed a Task Force Model agreement on 2025-03-21. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MISSOURI STATE HIGHWAY PATROL, MISSOURI STATE HIGHWAY PATROL AIRCRAFT DIVISION, MO.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ne-287g-ne-state-patrol",
+      "kind": "agency",
+      "name": "Nebraska State Patrol",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "NE State Patrol",
+      "owner_names": ["NEBRASKA STATE PATROL"],
+      "owner_states": ["NE"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-08-28", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Nebraska State Patrol signed a Task Force Model agreement on 2025-08-28. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to NEBRASKA STATE PATROL, NE.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-nh-287g-nh-state-police",
+      "kind": "agency",
+      "name": "New Hampshire State Police",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "NH State Police",
+      "owner_names": ["NEW HAMPSHIRE STATE POLICE"],
+      "owner_states": ["NH"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-04-25", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: New Hampshire State Police Department signed a Task Force Model agreement on 2025-04-25. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to NEW HAMPSHIRE STATE POLICE, NH.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-nc-287g-nc-highway-patrol",
+      "kind": "agency",
+      "name": "North Carolina State Highway Patrol",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "NC Highway Patrol",
+      "owner_names": ["NC HIGHWAY PATROL", "NORTH CAROLINA STATE HIGHWAY PATROL"],
+      "owner_states": ["NC"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-09-27", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: North Carolina State Highway Patrol signed a Task Force Model agreement on 2026-09-27. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to NC HIGHWAY PATROL, NORTH CAROLINA STATE HIGHWAY PATROL, NC.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-oh-287g-butler-county-sheriff",
+      "kind": "agency",
+      "name": "Butler County Sheriff's Office, Ohio",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Butler Co Sheriff",
+      "owner_names": ["BUTLER COUNTY SHERIFF"],
+      "owner_states": ["OH"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-04-02", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Butler County Sheriff's Office signed a Task Force Model agreement on 2025-04-02. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to BUTLER COUNTY SHERIFF, OH.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ok-287g-canadian-county-sheriff",
+      "kind": "agency",
+      "name": "Canadian County Sheriff's Office, Oklahoma",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Canadian Co Sheriff",
+      "owner_names": ["CANADIAN CO SHERIFFS OFFICE"],
+      "owner_states": ["OK"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-03-19", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Canadian County Sheriff's Office signed a Task Force Model agreement on 2026-03-19. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to CANADIAN CO SHERIFFS OFFICE, OK.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ok-287g-ok-dps",
+      "kind": "agency",
+      "name": "Oklahoma Department of Public Safety (Oklahoma Highway Patrol)",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "OK DPS",
+      "owner_names": ["DEPARTMENT OF PUBLIC SAFETY", "OKLAHOMA DEPARTMENT OF PUBLIC SAFETY"],
+      "owner_states": ["OK"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-02-18", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Oklahoma Department of Public Safety signed a Task Force Model agreement on 2025-02-18. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to DEPARTMENT OF PUBLIC SAFETY, OKLAHOMA DEPARTMENT OF PUBLIC SAFETY, OK.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-sc-287g-oconee-county-sheriff",
+      "kind": "agency",
+      "name": "Oconee County Sheriff's Office, South Carolina",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Oconee Co Sheriff",
+      "owner_names": ["OCONEE COUNTY SHERIFF DEPT", "OCONEE COUNTY SHERIFF'S DEPT"],
+      "owner_states": ["SC"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-12-02", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Oconee County Sheriff's Office signed a Task Force Model agreement on 2026-12-02. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to OCONEE COUNTY SHERIFF DEPT, OCONEE COUNTY SHERIFF'S DEPT, SC.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-sc-287g-pickens-county-sheriff",
+      "kind": "agency",
+      "name": "Pickens County Sheriff's Office, South Carolina",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Pickens Co Sheriff",
+      "owner_names": ["PICKENS COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["SC"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-05-16", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Pickens County Sheriff's Office signed a Task Force Model agreement on 2025-05-16. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PICKENS COUNTY SHERIFFS OFFICE, SC.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-sd-287g-sd-highway-patrol",
+      "kind": "agency",
+      "name": "South Dakota Highway Patrol",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "SD Highway Patrol",
+      "owner_names": ["SOUTH DAKOTA HIGHWAY PATROL"],
+      "owner_states": ["SD"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-05-22", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: South Dakota Highway Patrol signed a Task Force Model agreement on 2025-05-22. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to SOUTH DAKOTA HIGHWAY PATROL, SD.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-tn-287g-knox-county-sheriff",
+      "kind": "agency",
+      "name": "Knox County Sheriff's Office, Tennessee",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Knox Co Sheriff",
+      "owner_names": ["KNOX COUNTY SHERIFFS DEPART", "KNOX COUNTY SHERIFFS DEPARTMENT", "KNOX COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["TN"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2026-09-11", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Knox County Sheriff's Office signed a Task Force Model agreement on 2026-09-11. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to KNOX COUNTY SHERIFFS DEPART, KNOX COUNTY SHERIFFS DEPARTMENT, KNOX COUNTY SHERIFFS OFFICE, TN.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-tn-287g-putnam-county-sheriff",
+      "kind": "agency",
+      "name": "Putnam County Sheriff's Office, Tennessee",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Putnam Co Sheriff",
+      "owner_names": ["PUTNAM COUNTY SHERIFF'S DEPARTMENT", "PUTNAM COUNTY SHERIFF'S OFICE"],
+      "owner_states": ["TN"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-06-24", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Putnam County Sheriff's Office signed a Task Force Model agreement on 2025-06-24. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to PUTNAM COUNTY SHERIFF'S DEPARTMENT, PUTNAM COUNTY SHERIFF'S OFICE, TN.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-tx-287g-jefferson-county-sheriff",
+      "kind": "agency",
+      "name": "Jefferson County Sheriff's Office, Texas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Jefferson Co Sheriff",
+      "owner_names": ["JEFFERSON COUNTY SHERIFF DEPT", "JEFFERSON COUNTY SHERIFF'S OFFICE", "JEFFERSON COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["TX"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-06-30", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Jefferson County Sheriff's Office signed a Task Force Model agreement on 2025-06-30. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to JEFFERSON COUNTY SHERIFF DEPT, JEFFERSON COUNTY SHERIFF'S OFFICE, JEFFERSON COUNTY SHERIFFS OFFICE, TX.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-tx-287g-kleberg-county-sheriff",
+      "kind": "agency",
+      "name": "Kleberg County Sheriff's Office, Texas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Kleberg Co Sheriff",
+      "owner_names": ["KLEBERG COUNTY SHERIFF OFFICE"],
+      "owner_states": ["TX"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-12-18", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Kleberg County Sheriff's Office signed a Task Force Model agreement on 2025-12-18. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to KLEBERG COUNTY SHERIFF OFFICE, TX.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-tx-287g-mclennan-county-sheriff",
+      "kind": "agency",
+      "name": "McLennan County Sheriff's Office, Texas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "McLennan Co Sheriff",
+      "owner_names": ["MCLENNAN COUNTY SHERIFF'S DEPARTMENT", "MCLENNAN COUNTY SHERIFFS OFFICE"],
+      "owner_states": ["TX"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-12-12", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: McLennan County Sheriff's Office signed a Task Force Model agreement on 2025-12-12. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to MCLENNAN COUNTY SHERIFF'S DEPARTMENT, MCLENNAN COUNTY SHERIFFS OFFICE, TX.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-tx-287g-victoria-county-sheriff",
+      "kind": "agency",
+      "name": "Victoria County Sheriff's Office, Texas",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Victoria Co Sheriff",
+      "owner_names": ["VICTORIA COUNTY SHERIFF"],
+      "owner_states": ["TX"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-07-07", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Victoria County Sheriff's Office signed a Task Force Model agreement on 2025-07-07. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to VICTORIA COUNTY SHERIFF, TX.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-ut-287g-utah-county-sheriff",
+      "kind": "agency",
+      "name": "Utah County Sheriff's Office",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "Utah Co Sheriff",
+      "owner_names": ["UTAH COUNTY SHERIFF"],
+      "owner_states": ["UT"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-07-24", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: Utah County Sheriff's Office signed a Task Force Model agreement on 2025-07-24. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to UTAH COUNTY SHERIFF, UT.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
+    },
+    {
+      "id": "us-wv-287g-wv-state-police",
+      "kind": "agency",
+      "name": "West Virginia State Police",
+      "note": "Listed for its agreement with ICE, not for anything an aircraft of it was seen doing. An agreement covers the agency; it does not show that an aircraft was used in immigration enforcement.",
+      "short": "WV State Police",
+      "owner_names": ["WEST VIRGINIA STATE POLICE"],
+      "owner_states": ["WV"],
+      "status": "agency_287g",
+      "evidence": [
+        {"date": "2025-07-23", "what": "ICE's list of 287(g) participating agencies, the version of 16 December 2026: West Virginia State Police Department signed a Task Force Model agreement on 2025-07-23. Under that model officers the agency nominates may enforce immigration law during their routine police duties, under ICE's oversight.", "source_url": "https://www.ice.gov/287g"},
+        {"date": "2026-12-17", "what": "FAA registry: the crewed aircraft registered to WEST VIRGINIA STATE POLICE, WV.", "source_url": "https://registry.faa.gov/database/ReleasableAircraft.zip"}
+      ],
+      "added": "2026-12-18",
+      "cleared": null
     }
   ]
 }
