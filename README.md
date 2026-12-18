@@ -1,6 +1,6 @@
 # EnforcementAircraft
 
-A daily list of aircraft used in immigration enforcement in the United States, and of every aircraft registered to a federal law-enforcement agency. Each aircraft carries its Mode S address (hex), registration, registered owner and the entry that put it on the list. Each entry carries its evidence and sources.
+A daily list of aircraft used in immigration enforcement in the United States, and of every aircraft registered to a federal law-enforcement agency. Each aircraft carries its Mode S address (hex), registration, the manufacturer's serial number where the FAA registry has it, registered owner and the entry that put it on the list. Each entry carries its evidence and sources.
 
 This is a downloadable file, not an API.
 
@@ -50,11 +50,13 @@ The researched entries live in `entries.json` in this repository, so each change
  "registry_date": "2026-10-21",
  "counts": {"aircraft": 287, "held_back_incomplete": 0, "by_entry": {}, "by_status": {}},
  "entries": [{"id": "...", "kind": "rule|agency|aircraft", "name": "...", "status": "...", "evidence": [{"date": "...", "what": "...", "source_url": "..."}], "added": "...", "cleared": null}],
- "aircraft": [{"hex": "a00808", "registration": "N1007G", "owner": "DEPARTMENT OF HOMELAND SECURITY", "country": "US", "state": "DC", "agency": "DHS", "make": "AIRBUS HELICOPTERS INC", "model": "AS350B3", "icao_type": "AS50", "year": "2022", "entry": "us-federal-law-enforcement", "status": "sourced"}]
+ "aircraft": [{"hex": "a00808", "registration": "N1007G", "serial": "9164", "owner": "DEPARTMENT OF HOMELAND SECURITY", "country": "US", "state": "DC", "agency": "DHS", "make": "AIRBUS HELICOPTERS INC", "model": "AS350B3", "icao_type": "AS50", "year": "2022", "entry": "us-federal-law-enforcement", "status": "sourced"}]
 }
 ```
 
 Hex addresses are lower case. Owner names are as the FAA registry writes them.
+
+`serial` is the manufacturer's serial number from the FAA registry, or `null` where the registry has none, as for military aircraft. It is the one identifier that stays with an airframe: a US aircraft given a new registration gets a new hex too. A serial number is not unique, not even within one manufacturer, so compare the make and model as well. Added 2026-12-17.
 
 Every aircraft carries an ICAO type designator. It comes from `faa_icao_types.csv` in this repository, which maps each FAA make and model code to its designator and names the entry in FAA Order JO 7360.1K, *Aircraft Type Designators*, that carries it. An aircraft whose make and model is not mapped there is left out of the file until it is.
 
