@@ -2718,6 +2718,75 @@
       ],
       "added": "2026-12-17",
       "cleared": null
+    },
+    {
+      "id": "ice-air-charter-a79556",
+      "kind": "aircraft",
+      "name": "ICE Air charter: Journey Aviation Gulfstream Aerospace GV-SP (G550) N588TN, hex A79556",
+      "short": "ICE",
+      "hex": "a79556",
+      "registration": "N588TN",
+      "serial": "5109",
+      "owner": "TANNJETS AEROSPACE II LLC",
+      "operator": "Journey Aviation",
+      "icao_type": "GLF5",
+      "basis": "callsign",
+      "status": "ice_air_charter",
+      "evidence": [
+        {"date": "2026-11-22", "what": "Broadcast ICE Air's call sign NASH18, heard for 317 minutes, and came down at Phoenix-Mesa AZ (IWA), an ICE Air staging hub. NASH18 on every day from 2026-11-18 to 2026-11-22, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=a79556&showTrace=2026-11-22"},
+        {"date": "2026-11-26", "what": "Broadcast ICE Air's call sign NASH11, heard for 216 minutes, and came down at Alexandria LA (AEX), an ICE Air staging hub. NASH11 on every day from 2026-11-23 to 2026-11-26, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=a79556&showTrace=2026-11-26"},
+        {"date": "2026-11-20", "what": "Gillian Brockell's tracker of ICE's third-country removals lists N588TN, flown by Journey Aviation, for a likely removal to Rwanda on 20 November 2026.", "source_url": "https://gillianbrockell.com/tracking-all-of-trumps-third-country-removals-that-we-know-of/"},
+        {"date": "2026-11-02", "what": "NASH and two digits is the call sign ICE Air's flights have used since 2 November 2026, in place of VELUX: measured in adsb.lol's open data (ODbL 1.0), where charter N319NV broadcast VELUX53, GXAUX53 and NASH53 in one flight.", "source_url": "https://adsb.lol/?icao=a36980&showTrace=2026-11-02"},
+        {"date": "2026-12-17", "what": "FAA registry: N588TN is registered to TANNJETS AEROSPACE II LLC, a GULFSTREAM AEROSPACE GV-SP (G550), serial 5109.", "source_url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=588TN"}
+      ],
+      "added": "2026-12-17",
+      "cleared": null
+    },
+    {
+      "id": "ice-air-charter-a7322a",
+      "kind": "aircraft",
+      "name": "ICE Air charter: Business Jet Services Gulfstream Aerospace G-V N563BB, hex A7322A",
+      "short": "ICE",
+      "hex": "a7322a",
+      "registration": "N563BB",
+      "serial": "563",
+      "owner": "GULFSTREAM V 563 LLC",
+      "operator": "Business Jet Services",
+      "icao_type": "GLF5",
+      "basis": "callsign",
+      "status": "ice_air_charter",
+      "evidence": [
+        {"date": "2026-11-28", "what": "Broadcast ICE Air's call sign NASH17, heard for 123 minutes, outbound from Alexandria LA (AEX), an ICE Air staging hub. The same call sign on 2026-11-29 and 2026-11-30 around Dakar, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=a7322a&showTrace=2026-11-28"},
+        {"date": "2026-12-01", "what": "Flew as NASH17 back to Alexandria LA (AEX) and on to Dallas Love Field, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=a7322a&showTrace=2026-12-01"},
+        {"date": "2026-11-29", "what": "Gillian Brockell's tracker of ICE's third-country removals lists N563BB, flown by Business Jet Services, for removals to Burundi and Sierra Leone on 29 November 2026.", "source_url": "https://gillianbrockell.com/tracking-all-of-trumps-third-country-removals-that-we-know-of/"},
+        {"date": "2026-11-02", "what": "NASH and two digits is the call sign ICE Air's flights have used since 2 November 2026, in place of VELUX: measured in adsb.lol's open data (ODbL 1.0), where charter N319NV broadcast VELUX53, GXAUX53 and NASH53 in one flight.", "source_url": "https://adsb.lol/?icao=a36980&showTrace=2026-11-02"},
+        {"date": "2026-12-17", "what": "FAA registry: N563BB is registered to GULFSTREAM V 563 LLC, a GULFSTREAM AEROSPACE G-V, serial 563.", "source_url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=563BB"}
+      ],
+      "added": "2026-12-17",
+      "cleared": null
+    },
+    {
+      "id": "ice-air-charter-ac38d3",
+      "kind": "aircraft",
+      "name": "ICE Air charter: Gulfstream Aerospace GV-SP (G550) N887LC, hex AC38D3",
+      "note": "A Gulfstream G550. Aircraft databases that go by the tail number can still show the Bombardier Challenger 300 that carried N887LC before.",
+      "short": "ICE",
+      "hex": "ac38d3",
+      "registration": "N887LC",
+      "serial": "5403",
+      "owner": "BANK OF UTAH TRUSTEE",
+      "operator": "",
+      "icao_type": "GLF5",
+      "basis": "callsign",
+      "status": "ice_air_charter",
+      "evidence": [
+        {"date": "2026-12-02", "what": "Broadcast ICE Air's call sign NASH50, heard for 44 minutes, outbound from Alexandria LA (AEX), an ICE Air staging hub, over the Gulf, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=ac38d3&showTrace=2026-12-02"},
+        {"date": "2026-12-03", "what": "Flew as NASH50 from over the Gulf back to Alexandria LA (AEX) and on to Dallas Love Field; the same call sign out of Dallas on 2026-12-01, in adsb.lol's open data (ODbL 1.0).", "source_url": "https://adsb.lol/?icao=ac38d3&showTrace=2026-12-03"},
+        {"date": "2026-11-02", "what": "NASH and two digits is the call sign ICE Air's flights have used since 2 November 2026, in place of VELUX: measured in adsb.lol's open data (ODbL 1.0), where charter N319NV broadcast VELUX53, GXAUX53 and NASH53 in one flight.", "source_url": "https://adsb.lol/?icao=a36980&showTrace=2026-11-02"},
+        {"date": "2026-12-17", "what": "FAA registry: N887LC is registered to BANK OF UTAH TRUSTEE, a GULFSTREAM AEROSPACE GV-SP (G550), serial 5403. The registry's files to 2026-12-09 had serial 5403 as N777YJ, with the number N887LC reserved for it; the Bombardier Challenger 300 that carried N887LC before, serial 20198, is now N432MC.", "source_url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?NNumberTxt=887LC"}
+      ],
+      "added": "2026-12-17",
+      "cleared": null
     }
   ]
 }
